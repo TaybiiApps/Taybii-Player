@@ -1,2 +1,54 @@
-# Taybii-Player
-Ad-free offline video and music player for Android — AMOLED UI, playlists, playback gestures, picture-in-picture and local media tools.
+<div align="center">
+  <img src="icon.webp" width="96" alt="Taybii Player icon">
+  <h1>Taybii Player</h1>
+  <p><strong>Your media. Completely offline.</strong></p>
+  <p>Free, ad-free video and music player for Android.</p>
+  <p><a href="https://github.com/TaybiiApps/Taybii-Player/releases/latest"><img src="https://img.shields.io/github/v/release/TaybiiApps/Taybii-Player?style=for-the-badge&color=0A84FF" alt="Latest release"></a> <a href="https://github.com/TaybiiApps/Taybii-Player/releases"><img src="https://img.shields.io/github/downloads/TaybiiApps/Taybii-Player/total?style=for-the-badge&color=0A84FF" alt="Downloads"></a> <img src="https://img.shields.io/badge/Android-ARM64-0A84FF?style=for-the-badge" alt="Android ARM64"></p>
+  <h2><a href="https://github.com/TaybiiApps/Taybii-Player/releases/latest">⬇ Download Taybii Player</a></h2>
+</div>
+
+![Taybii Player video library, music library and Now Playing showcase](hero.png)
+
+## Why Taybii Player?
+
+A clean, lightweight media player for files you already have. No account, ads, or internet permission. Your media stays on your device.
+
+| Feature | What you get |
+| --- | --- |
+| Video library | History, folders, playlists, search, sorting and selection |
+| Music library | Songs, playlists, folders, albums, artists and shuffle |
+| Playback | Gestures for volume, brightness and seeking; speed, repeat, rotation, screen lock, audio and subtitle tracks |
+| Picture-in-picture | Continue watching in a floating Android video window on supported devices |
+| Media tools | Local MP3 conversion and supported MP4 clip export |
+| Independent engine | AndroidX Media3 / ExoPlayer with Android platform decoders |
+
+![More ways to enjoy your media](features.png)
+
+*The two promotional showcases use illustrative sample media to protect privacy. Below are actual v1.2.5 screenshots.*
+
+<p align="center"><img src="me-screen.jpg" width="250" alt="Actual Me screen"> <img src="mp3-converter-screen.jpg" width="250" alt="Actual MP3 converter screen"></p>
+
+## Download and install
+
+1. Open [the latest release](https://github.com/TaybiiApps/Taybii-Player/releases/latest).
+2. Download **Taybii-Player-1.2.5.apk** from Assets (4.47 MiB).
+3. Open the APK and allow installation from that source if Android prompts. Grant media access when requested.
+4. Future independent Taybii Player updates can install over the existing app when signed with the same developer certificate.
+
+**Compatibility:** ARM64 Android; minimum Android 7 for playback, Android 10+ for MP3 export. Picture-in-picture requires device support. Codec support depends on Android and the device. The maintainer tested this first public release on a POCO phone; broader device testing is ongoing.
+
+SHA-256: 93806af563098501dbb6a5843aca5a50e71071eec3fc22cd4a3238057e47ce09
+
+## Privacy and credits
+
+Taybii Player does not request internet permission. Its optional GitHub link opens an external browser only when tapped. Network streaming is not enabled.
+
+Playback uses [AndroidX Media3 / ExoPlayer](https://github.com/androidx/media) (Apache 2.0) and Android platform codecs. MP3 conversion uses the separately linked [LAME 3.100](https://lame.sourceforge.io/) library (LGPL v2 or later). The release includes the upstream source archive, [LAME license](LAME-COPYING.txt) and library replacement/re-signing instructions in the [source and relink bundle](https://github.com/TaybiiApps/Taybii-Player/releases/download/v1.2.5/LAME-3.100-source-and-relink.zip). Original compiler flags are not retained. GitHub icon: [Octicons](https://github.com/primer/octicons) (MIT). The library license does not extend to unrelated app assets.
+
+## Feedback
+
+Found a reproducible issue or have an idea? [Open an issue](https://github.com/TaybiiApps/Taybii-Player/issues) with your app version, device, Android version and steps to reproduce. Please do not share private media or credentials.
+
+---
+
+<p align="center">Made by <strong><a href="https://github.com/TaybiiApps">TaybiiApps</a></strong> · <a href="https://github.com/TaybiiApps/Taybii-Share">Explore Taybii Share</a></p>
