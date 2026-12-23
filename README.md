@@ -7,7 +7,20 @@
   <h2><a href="https://github.com/TaybiiApps/Taybii-Player/releases/latest">⬇ Download Taybii Player</a></h2>
 </div>
 
-![Taybii Player video library, music library and Now Playing showcase](hero.png)
+## Screenshots
+
+<p align="center">
+<img src="01-video-library.png" width="220" alt="Video library showcase">
+<img src="02-music-library.png" width="220" alt="Music library showcase">
+<img src="03-now-playing.png" width="220" alt="Now Playing showcase">
+</p>
+<p align="center">
+<img src="04-picture-in-picture.png" width="220" alt="Picture-in-picture showcase">
+<img src="05-developer.png" width="220" alt="Me and developer links showcase">
+<img src="06-converter.png" width="220" alt="Local MP3 converter showcase">
+</p>
+
+*Promotional cards based on v1.2.5 screens, with illustrative media names and thumbnails to protect privacy.*
 
 ## Why Taybii Player?
 
@@ -21,12 +34,6 @@ A clean, lightweight media player for files you already have. No account, ads, o
 | Picture-in-picture | Continue watching in a floating Android video window on supported devices |
 | Media tools | Local MP3 conversion and supported MP4 clip export |
 | Independent engine | AndroidX Media3 / ExoPlayer with Android platform decoders |
-
-![More ways to enjoy your media](features.png)
-
-*The two promotional showcases use illustrative sample media to protect privacy. Below are actual v1.2.5 screenshots.*
-
-<p align="center"><img src="me-screen.jpg" width="250" alt="Actual Me screen"> <img src="mp3-converter-screen.jpg" width="250" alt="Actual MP3 converter screen"></p>
 
 ## Download and install
 
@@ -52,3 +59,4 @@ Found a reproducible issue or have an idea? [Open an issue](https://github.com/T
 ---
 
 <p align="center">Made by <strong><a href="https://github.com/TaybiiApps">TaybiiApps</a></strong> · <a href="https://github.com/TaybiiApps/Taybii-Share">Explore Taybii Share</a></p>
+
